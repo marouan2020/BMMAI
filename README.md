@@ -21,7 +21,8 @@ Je développe une architecture associant modèles de langage locaux, recherche s
 # Structure de BMMAI
 <img width="267" height="519" alt="image" src="https://github.com/user-attachments/assets/469dc46f-12e8-4b8d-bdf5-f06bcf4450a1" />
 
-<img width="970" height="493" alt="image" src="https://github.com/user-attachments/assets/148e17d6-e79d-4452-8f4b-f961e9bb17cf" />
+# Prochaine phase du projet:
+<img width="953" height="392" alt="image" src="https://github.com/user-attachments/assets/6c1545ff-7e9d-41d8-9ef5-090f8ddedbb7" />
 
 
 # Website:
