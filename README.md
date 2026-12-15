@@ -21,5 +21,8 @@ Je développe une architecture associant modèles de langage locaux, recherche s
 # Structure de BMMAI
 <img width="267" height="519" alt="image" src="https://github.com/user-attachments/assets/469dc46f-12e8-4b8d-bdf5-f06bcf4450a1" />
 
+<img width="970" height="493" alt="image" src="https://github.com/user-attachments/assets/148e17d6-e79d-4452-8f4b-f961e9bb17cf" />
+
+
 # Website:
 https://www.marouan-ben-mansour.com/solutions-intelligence-artificielle/
