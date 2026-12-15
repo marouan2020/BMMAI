@@ -15,6 +15,31 @@ Je développe une architecture associant modèles de langage locaux, recherche s
  - python test_chroma.py
  - python test_pdf.py
  - python test_generation.py
+# Structure de BMMAI
+bmm-ai-rag/
+│
+├── app/
+│   ├── main.py
+│   │
+│   ├── api/
+│   │   └── rag.py
+│   │
+│   ├── database/
+│   │   └── chroma.py
+│   │
+│   ├── retrieval/
+│   │   ├── embedding.py
+│   │   └── rag_service.py
+│   │
+│   ├── generation/
+│   │   └── ollama_generator.py
+│   │
+│   └── ingestion/
+│
+├── documents/
+├── chroma_db/
+├── .env
+└── requirements.txt
    
 # Website:
 https://www.marouan-ben-mansour.com/solutions-intelligence-artificielle/
