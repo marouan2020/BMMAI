@@ -1,6 +1,8 @@
 # BMMAI
 BMMAI est mon projet personnel de recherche et développement autour des assistants IA privés et des architectures RAG.
 Je développe une architecture associant modèles de langage locaux, recherche sémantique et bases de connaissances documentaires.
+<img width="875" height="450" alt="image" src="https://github.com/user-attachments/assets/f1466e9a-6a75-4441-9fbd-95b835cac242" />
+
 
 # Le projet concerné est bmm-ai-rag, avec :
 - ChromaDB : collection bmm_ai_knowledge.
